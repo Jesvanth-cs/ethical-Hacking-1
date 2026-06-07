@@ -1,0 +1,604 @@
+Cybersecurity is the practice of protecting computers, networks, applications, and data from unauthorized access, attacks, damage, or theft. The goal is to ensure that digital systems remain secure, reliable, and trustworthy.
+
+
+Core Objectives of Cybersecurity
+
+
+Cybersecurity focuses on:
+
+
+
+Protecting sensitive information
+
+
+Preventing unauthorized access
+
+
+Detecting and responding to attacks
+
+
+Ensuring business continuity and system availability
+
+
+Reducing risks from cyber threats
+
+
+
+
+Types of Hackers
+
+
+A hacker is someone who uses technical knowledge to interact with computer systems. Not all hackers have malicious intentions.
+
+
+1. White Hat Hackers (Ethical Hackers)
+
+
+
+Authorized to test systems and find vulnerabilities.
+
+
+Work to improve security.
+
+
+Often employed by organizations or security firms.
+
+
+Follow legal and ethical guidelines.
+
+
+
+Example: Conducting a penetration test with permission to identify weaknesses before attackers can exploit them.
+
+
+2. Black Hat Hackers
+
+
+
+Gain unauthorized access to systems.
+
+
+Steal data, deploy malware, or cause damage.
+
+
+Operate illegally and for personal gain.
+
+
+
+Example: Stealing customer credit card information from a company's database.
+
+
+3. Gray Hat Hackers
+
+
+
+Operate between white and black hats.
+
+
+May discover vulnerabilities without permission.
+
+
+Usually do not intend harm but may violate laws or policies.
+
+
+
+Example: Finding a security flaw and reporting it without prior authorization.
+
+
+4. Script Kiddies
+
+
+
+Have limited technical expertise.
+
+
+Use tools created by others to launch attacks.
+
+
+Often motivated by curiosity or attention.
+
+
+
+5. Hacktivists
+
+
+
+Use hacking techniques to promote political or social causes.
+
+
+May deface websites or leak information.
+
+
+
+6. State-Sponsored Hackers
+
+
+
+Supported by governments.
+
+
+Conduct espionage, intelligence gathering, or cyber warfare.
+
+
+
+
+The CIA Triad
+
+
+The CIA Triad is a foundational model in cybersecurity that guides security policies and controls.
+
+
+Confidentiality
+
+
+Ensures that information is accessible only to authorized individuals.
+
+
+Methods to achieve confidentiality:
+
+
+
+Encryption
+
+
+Passwords and authentication
+
+
+Access control systems
+
+
+Multi-factor authentication (MFA)
+
+
+
+Example: Encrypting customer records so unauthorized users cannot read them.
+
+
+
+Integrity
+
+
+Ensures that data remains accurate, complete, and unaltered.
+
+
+Methods to maintain integrity:
+
+
+
+Hashing
+
+
+Digital signatures
+
+
+Version control
+
+
+Audit logs
+
+
+
+Example: Preventing attackers from modifying financial records.
+
+
+
+Availability
+
+
+Ensures that systems and data are accessible when needed.
+
+
+Methods to maintain availability:
+
+
+
+Backups
+
+
+Redundant systems
+
+
+Load balancing
+
+
+Disaster recovery planning
+
+
+
+Example: Keeping an online banking service operational during peak usage.
+
+
+
+CIA Triad Example
+
+
+Consider a hospital system:
+
+
+PrincipleExampleConfidentialityPatient records are accessible only to authorized staff.IntegrityMedical records cannot be altered without authorization.AvailabilityDoctors can access records whenever needed.
+
+
+
+Common Cybersecurity Threats
+
+
+1. Malware
+
+
+Malware (malicious software) is software designed to damage, disrupt, or gain unauthorized access to systems.
+
+
+Common Types of Malware
+
+
+Virus
+
+
+
+Attaches itself to legitimate files.
+
+
+Spreads when infected files are executed.
+
+
+
+Impact:
+
+
+
+Data corruption
+
+
+System instability
+
+
+File deletion
+
+
+
+Worm
+
+
+
+Self-replicates across networks.
+
+
+Does not require user interaction.
+
+
+
+Impact:
+
+
+
+Network congestion
+
+
+Rapid spread of infections
+
+
+
+Trojan Horse
+
+
+
+Appears legitimate but contains malicious code.
+
+
+
+Impact:
+
+
+
+Unauthorized access
+
+
+Data theft
+
+
+
+Spyware
+
+
+
+Secretly collects user information.
+
+
+
+Impact:
+
+
+
+Credential theft
+
+
+Privacy violations
+
+
+
+Keylogger
+
+
+
+Records keystrokes entered by users.
+
+
+
+Impact:
+
+
+
+Password theft
+
+
+Financial fraud
+
+
+
+
+2. Phishing
+
+
+Phishing is a social engineering attack where attackers impersonate trusted entities to trick users into revealing sensitive information.
+
+
+Common Phishing Methods
+
+
+
+Fake emails
+
+
+Fraudulent websites
+
+
+Text messages (SMS phishing or smishing)
+
+
+Voice calls (vishing)
+
+
+
+Example
+
+
+An employee receives an email that appears to be from a bank asking them to "verify their account." The link directs them to a fake login page where their credentials are stolen.
+
+
+Impact
+
+
+
+Account compromise
+
+
+Financial loss
+
+
+Identity theft
+
+
+Corporate data breaches
+
+
+
+Prevention
+
+
+
+Verify sender identities
+
+
+Avoid clicking suspicious links
+
+
+Use MFA
+
+
+Conduct security awareness training
+
+
+
+
+3. Ransomware
+
+
+Ransomware is malware that encrypts files or locks systems and demands payment for restoration.
+
+
+How It Works
+
+
+
+Victim opens a malicious attachment or link.
+
+
+Malware executes.
+
+
+Files are encrypted.
+
+
+A ransom note is displayed demanding payment.
+
+
+
+Impact
+
+
+
+Loss of access to critical data
+
+
+Business interruption
+
+
+Financial losses
+
+
+Reputational damage
+
+
+
+Prevention
+
+
+
+Regular backups
+
+
+Security updates
+
+
+Endpoint protection
+
+
+User awareness training
+
+
+
+
+Additional Common Threats
+
+
+Social Engineering
+
+
+Manipulating people into revealing sensitive information.
+
+
+Examples:
+
+
+
+Impersonation
+
+
+Pretexting
+
+
+Baiting
+
+
+
+Impact:
+
+
+
+Credential theft
+
+
+Unauthorized access
+
+
+
+
+Denial-of-Service (DoS) and Distributed Denial-of-Service (DDoS)
+
+
+Attackers overwhelm a system with traffic, making services unavailable.
+
+
+Impact on CIA Triad:
+
+
+
+Primarily affects Availability.
+
+
+
+
+Insider Threats
+
+
+Threats originating from employees, contractors, or trusted individuals.
+
+
+Impact:
+
+
+
+Data theft
+
+
+Sabotage
+
+
+Unauthorized disclosure of information
+
+
+
+
+Relationship Between Threats and the CIA Triad
+
+
+ThreatConfidentialityIntegrityAvailabilityPhishing✓✓Spyware✓Keylogger✓Virus✓✓Ransomware✓✓✓DDoS Attack✓Insider Threat✓✓✓
+
+
+
+Ethical Hacking and Its Role
+
+
+Ethical hacking is the authorized practice of testing systems to identify and fix security weaknesses before malicious attackers can exploit them.
+
+
+Ethical hackers:
+
+
+
+Obtain permission before testing
+
+
+Follow legal and organizational rules
+
+
+Document vulnerabilities
+
+
+Recommend remediation measures
+
+
+Help strengthen security posture
+
+
+
+Common ethical hacking activities include:
+
+
+
+Vulnerability assessment
+
+
+Penetration testing
+
+
+Security auditing
+
+
+Risk analysis
+
+
+
+
+Key Takeaways
+
+
+
+Cybersecurity protects systems, networks, and data from cyber threats.
+
+
+The CIA Triad—Confidentiality, Integrity, and Availability—is the foundation of information security.
+
+
+White hat hackers use their skills ethically to improve security, while black hat hackers exploit systems for malicious purposes.
+
+
+Major threats include malware, phishing, ransomware, social engineering attacks, and DDoS attacks.
+
+
+These threats can compromise confidentiality, alter data integrity, and disrupt system availability.
+
+
+Ethical hacking helps organizations proactively identify and address vulnerabilities before attackers can exploit them.
+
+
